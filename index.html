@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selayang Pandang PP. APIS Al Idrisy 2 Jember</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans, Amiri & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emerald: {
+                            850: '#064e3b',
+                            900: '#065f46',
+                            950: '#022c22',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                        },
+                        cream: {
+                            50: '#fdfbf7',
+                            100: '#f7f3eb',
+                            200: '#ede5d5',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                        arabic: ['"Amiri"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Pola Geometris Islami Halus */
+        .islamic-pattern {
+            background-color: #064e3b;
+            background-image: radial-gradient(rgba(217, 119, 6, 0.15) 1.5px, transparent 1.5px), radial-gradient(rgba(217, 119, 6, 0.1) 1.5px, #064e3b 1.5px);
+            background-size: 36px 36px;
+            background-position: 0 0, 18px 18px;
+        }
+        .cream-pattern {
+            background-color: #fdfbf7;
+            background-image: radial-gradient(rgba(6, 95, 70, 0.06) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        /* Animasi Transisi Halus */
+        .fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fdfbf7;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #065f46;
+            border-radius: 9999px;
+        }
+        /* Print Styles */
+        @media print {
+            .no-print { display: none !important; }
+            body { background: white !important; color: black !important; }
+            section { page-break-inside: avoid; padding-top: 1.5rem !important; padding-bottom: 1.5rem !important; }
+        }
+        /* Titik Pin Hotspot A - H di Atas Logo Resmi */
+        .emblem-hotspot {
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            border-radius: 9999px;
+            transform: translate(-50%, -50%);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 12px;
+            border: 2px solid #ffffff;
+            box-shadow: 0 4px 10px rgba(2, 44, 34, 0.35);
+            transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+            z-index: 20;
+        }
+        .emblem-hotspot:hover {
+            transform: translate(-50%, -50%) scale(1.12);
+        }
+        .emblem-hotspot.active {
+            background-color: #f59e0b;
+            color: #022c22;
+            transform: translate(-50%, -50%) scale(1.18);
+            box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.35), 0 6px 14px rgba(2, 44, 34, 0.45);
+        }
+        .emblem-hotspot:not(.active) {
+            background-color: #065f46;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body class="bg-cream-50 text-slate-800 font-sans antialiased selection:bg-emerald-900 selection:text-amber-300">
+
+    <!-- Navbar Sticky Responsif -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-cream-200 shadow-sm no-print">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 sm:h-20">
+                <!-- Brand -->
+                <a href="#beranda" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-white border border-cream-200 p-1 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform overflow-hidden">
+                        <img src="https://drive.google.com/thumbnail?id=159cDCjXrT7bl5BhBGXKYVGLFflelKgE4&sz=w1000" alt="Logo PP. APIS Al Idrisy 2 Jember" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden w-full h-full rounded-lg bg-emerald-900 items-center justify-center text-gold-400">
+                            <span class="font-arabic text-base font-bold leading-none">الإدريسي</span>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="block font-serif font-bold text-emerald-950 text-sm sm:text-base leading-tight">PP. APIS Al Idrisy 2</span>
+                        <span class="block text-[11px] sm:text-xs font-medium text-gold-600 tracking-wide">Beramal Ilmiah Berilmu Amaliah</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700">
+                    <a href="#profil" class="hover:text-emerald-900 transition-colors py-2">Profil & Sejarah</a>
+                    <a href="#visi-lambang" class="hover:text-emerald-900 transition-colors py-2">Visi & Lambang</a>
+                    <a href="#kurikulum" class="hover:text-emerald-900 transition-colors py-2">Kurikulum</a>
+                    <a href="#jadwal" class="hover:text-emerald-900 transition-colors py-2">Jadwal Rutin</a>
+                    <a href="#program" class="hover:text-emerald-900 transition-colors py-2">Program & Sosial</a>
+                </nav>
+
+                <!-- Action Buttons -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <button onclick="openPresentationMode()" class="inline-flex items-center gap-1.5 px-3 py-2 sm:px-4 sm:py-2 rounded-xl bg-emerald-900 text-white text-xs sm:text-sm font-semibold hover:bg-emerald-800 transition-all shadow-sm cursor-pointer" title="Mode Presentasi Slide">
+                        <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"></path></svg>
+                        <span class="hidden sm:inline">Mode Slide</span>
+                    </button>
+                    <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-3 py-2 sm:px-3.5 sm:py-2 rounded-xl bg-cream-100 text-emerald-950 border border-cream-200 text-xs sm:text-sm font-semibold hover:bg-cream-200 transition-all cursor-pointer" title="Cetak Ringkasan Profil">
+                        <svg class="w-4 h-4 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
+                        <span class="hidden md:inline">Cetak</span>
+                    </button>
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-xl text-slate-700 hover:bg-cream-100 focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-cream-200 px-4 pt-2 pb-4 space-y-1 shadow-lg">
+            <a href="#profil" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-cream-100 hover:text-emerald-900">1. Profil, Sejarah & Kepemimpinan</a>
+            <a href="#visi-lambang" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-cream-100 hover:text-emerald-900">2. Visi, Misi & Filosofi Lambang</a>
+            <a href="#kurikulum" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-cream-100 hover:text-emerald-900">3. Kurikulum & Kegiatan Santri</a>
+            <a href="#jadwal" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-cream-100 hover:text-emerald-900">4. Jadwal Kegiatan Rutin</a>
+            <a href="#program" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-cream-100 hover:text-emerald-900">5. Program Tahunan & Sosial</a>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section id="beranda" class="relative islamic-pattern text-white overflow-hidden py-16 sm:py-24 lg:py-28">
+        <!-- Decorative Gold Glow -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-gold-500/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-emerald-400/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Left Text Content -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-gold-400/30 text-gold-400 text-xs sm:text-sm font-semibold tracking-wider uppercase backdrop-blur-sm">
+                        <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
+                        Profil Resmi Pondok Pesantren
+                    </div>
+
+                    <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight text-white">
+                        Selayang Pandang <br>
+                        <span class="text-gold-400">PP. APIS Al Idrisy 2</span> Jember
+                    </h1>
+
+                    <p class="text-lg sm:text-xl font-medium text-emerald-100 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        <span class="italic text-gold-300 font-serif">"Sentuhan Mendekati Khalayak"</span> — Asrama Pelajar Islam Salafiyah (A.P.I.S), memadukan tradisi keilmuan pesantren salafiyah dengan pendidikan formal modern.
+                    </p>
+
+                    <!-- Info Lokasi & Legalitas -->
+                    <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-5 pt-2 text-xs sm:text-sm text-emerald-100/90">
+                        <div class="flex items-center gap-2 bg-emerald-950/60 px-3.5 py-2 rounded-xl border border-emerald-700/50">
+                            <svg class="w-4 h-4 text-gold-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <span>Jl. Manggar X No. 9, Patrang, Jember, Jawa Timur</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-emerald-950/60 px-3.5 py-2 rounded-xl border border-emerald-700/50">
+                            <svg class="w-4 h-4 text-gold-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                            <span>NSPP: 512 350 929 008</span>
+                        </div>
+                    </div>
+
+                    <!-- Tombol Navigasi Cepat -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-4 no-print">
+                        <a href="#profil" class="px-6 py-3.5 rounded-2xl bg-gold-500 hover:bg-gold-600 text-emerald-950 font-bold text-sm sm:text-base shadow-lg shadow-gold-600/20 transition-all hover:-translate-y-0.5">
+                            Profil & Sejarah
+                        </a>
+                        <a href="#jadwal" class="px-6 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-sm sm:text-base backdrop-blur-sm transition-all">
+                            Kegiatan & Jadwal
+                        </a>
+                        <a href="#program" class="px-6 py-3.5 rounded-2xl bg-emerald-950/70 hover:bg-emerald-950 text-gold-300 border border-gold-400/30 font-semibold text-sm sm:text-base transition-all">
+                            Program Tahunan & Sosial
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Emblem Card -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 sm:p-8 max-w-sm w-full text-center shadow-2xl">
+                        <div class="font-arabic text-2xl sm:text-3xl text-gold-300 mb-3">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</div>
+                        <!-- Logo Resmi Utama -->
+                        <div class="w-48 h-48 sm:w-56 sm:h-56 mx-auto my-2 flex items-center justify-center drop-shadow-2xl">
+                            <img src="https://drive.google.com/uc?export=view&id=159cDCjXrT7bl5BhBGXKYVGLFflelKgE4" alt="Logo Resmi Pondok Pesantren APIS Al Idrisy 2 Jember" class="w-full h-full object-contain hover:scale-105 transition-transform duration-300" onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=159cDCjXrT7bl5BhBGXKYVGLFflelKgE4&sz=w1000';">
+                        </div>
+                        <div class="mt-3 pt-3 border-t border-white/15">
+                            <p class="text-xs text-emerald-100 font-medium">A.P.I.S = <strong class="text-gold-300">A</strong>srama <strong class="text-gold-300">P</strong>elajar <strong class="text-gold-300">I</strong>slam <strong class="text-gold-300">S</strong>alafiyah</p>
+                            <p class="text-[11px] text-emerald-200/80 mt-1">Berdiri sejak 1987 • Terdaftar Resmi 1989</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. PROFIL, SEJARAH & KEPEMIMPINAN -->
+    <section id="profil" class="py-16 sm:py-24 cream-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold tracking-widest uppercase text-gold-600">Identitas & Akar Keilmuan</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emerald-950 mt-2">Profil, Sejarah & Kepemimpinan</h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
+                    Mengenal perjalanan berdirinya Pondok Pesantren A.P.I.S Al Idrisy 2 Jember, sanad keilmuan dari Ponorogo, hingga legalitas resmi lembaga.
+                </p>
+            </div>
+
+            <!-- Kepanjangan APIS Banner -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+                <div class="bg-white p-5 rounded-2xl border border-cream-200 shadow-sm text-center hover:border-emerald-700 transition-colors">
+                    <span class="inline-block w-10 h-10 rounded-xl bg-emerald-900 text-gold-400 font-serif font-bold text-xl leading-10 mb-2">A</span>
+                    <h3 class="font-bold text-emerald-950 text-base">ASRAMA</h3>
+                    <p class="text-xs text-slate-500 mt-1">Hunian & pembinaan karakter 24 jam</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-cream-200 shadow-sm text-center hover:border-emerald-700 transition-colors">
+                    <span class="inline-block w-10 h-10 rounded-xl bg-emerald-900 text-gold-400 font-serif font-bold text-xl leading-10 mb-2">P</span>
+                    <h3 class="font-bold text-emerald-950 text-base">PELAJAR</h3>
+                    <p class="text-xs text-slate-500 mt-1">Wadah siswa madrasah & mahasiswa</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-cream-200 shadow-sm text-center hover:border-emerald-700 transition-colors">
+                    <span class="inline-block w-10 h-10 rounded-xl bg-emerald-900 text-gold-400 font-serif font-bold text-xl leading-10 mb-2">I</span>
+                    <h3 class="font-bold text-emerald-950 text-base">ISLAM</h3>
+                    <p class="text-xs text-slate-500 mt-1">Berhaluan Ahlussunnah Wal Jama'ah</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-cream-200 shadow-sm text-center hover:border-emerald-700 transition-colors">
+                    <span class="inline-block w-10 h-10 rounded-xl bg-emerald-900 text-gold-400 font-serif font-bold text-xl leading-10 mb-2">S</span>
+                    <h3 class="font-bold text-emerald-950 text-base">SALAFIYAH</h3>
+                    <p class="text-xs text-slate-500 mt-1">Pelestari tradisi kajian kitab klasik</p>
+                </div>
+            </div>
+
+            <!-- Grid Sejarah, Kepemimpinan & Legalitas -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Sejarah Timeline (7 Cols) -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-cream-200 shadow-sm">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-amber-100 text-gold-700 flex items-center justify-center">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-emerald-950">Sejarah & Akar Keilmuan</h3>
+                    </div>
+
+                    <div class="relative border-l-2 border-emerald-800/30 ml-3.5 space-y-8 pb-2">
+                        <!-- Item 1 -->
+                        <div class="relative pl-7">
+                            <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-gold-500 ring-4 ring-amber-100"></span>
+                            <span class="text-xs font-bold uppercase tracking-wider text-gold-600">Akar Sanad & Induk Pesantren</span>
+                            <h4 class="font-bold text-emerald-950 text-base sm:text-lg mt-0.5">Yayasan Pondok Pesantren Al Idris Banyudono, Ponorogo</h4>
+                            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                Berakar dari Pondok Pesantren Salafiyah "Al-Idris" yang beralamat di Jl. Urip Sumoharjo No. 111, Banyudono, Ponorogo, yang didirikan oleh almaghfurlah <strong>KH. Moh. Idris</strong> (termasuk tradisi silaturahmi santri ke Ponorogo seperti kunjungan tahun 2011).
+                            </p>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="relative pl-7">
+                            <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emerald-800 ring-4 ring-emerald-100"></span>
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-800">Tahun 1987</span>
+                            <h4 class="font-bold text-emerald-950 text-base sm:text-lg mt-0.5">Pembangunan Awal di Patrang, Jember</h4>
+                            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                Perintisan dan pembangunan fisik asrama awal dimulai pada tahun 1987 di kawasan Patrang, Jember, sebagai wujud pengembangan dakwah dan pendidikan bagi pelajar serta mahasiswa.
+                            </p>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="relative pl-7">
+                            <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emerald-800 ring-4 ring-emerald-100"></span>
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-800">Tahun 1989</span>
+                            <h4 class="font-bold text-emerald-950 text-base sm:text-lg mt-0.5">Resmi Berdiri & Beroperasi</h4>
+                            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                PP. APIS Al Idrisy 2 Jember resmi berdiri pada tahun 1989 di Jl. Manggar X No. 9, Kelurahan Patrang, Kecamatan Patrang, Kabupaten Jember, Jawa Timur.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kepemimpinan & Legalitas (5 Cols) -->
+                <div class="lg:col-span-5 space-y-6">
+                    <!-- Kepemimpinan Card -->
+                    <div class="bg-white rounded-3xl p-6 sm:p-7 border border-cream-200 shadow-sm">
+                        <h3 class="font-serif text-xl font-bold text-emerald-950 mb-4 flex items-center gap-2">
+                            <svg class="w-5 h-5 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            Kepemimpinan & Pengasuh
+                        </h3>
+                        <div class="space-y-4">
+                            <div class="p-4 rounded-2xl bg-cream-50 border border-cream-200 flex items-start gap-3.5">
+                                <div class="w-11 h-11 rounded-full bg-emerald-900 text-gold-400 flex items-center justify-center font-serif font-bold text-lg shrink-0">I</div>
+                                <div>
+                                    <span class="text-[11px] font-bold uppercase tracking-wider text-gold-600">Pendiri & Pengasuh Pertama</span>
+                                    <h4 class="font-bold text-emerald-950 text-sm sm:text-base">Drs. KH. Ahmad Baihaqie Idris, M.Pd.I</h4>
+                                </div>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-cream-50 border border-cream-200 flex items-start gap-3.5">
+                                <div class="w-11 h-11 rounded-full bg-gold-600 text-white flex items-center justify-center font-serif font-bold text-lg shrink-0">II</div>
+                                <div>
+                                    <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-800">Pengasuh Kedua</span>
+                                    <h4 class="font-bold text-emerald-950 text-sm sm:text-base">Ust. KH. Syifa Nur Asfahan</h4>
+                                </div>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-cream-50 border border-cream-200 flex items-start gap-3.5">
+                                <div class="w-11 h-11 rounded-full bg-emerald-800 text-gold-300 flex items-center justify-center font-serif font-bold text-lg shrink-0">III</div>
+                                <div>
+                                    <span class="text-[11px] font-bold uppercase tracking-wider text-gold-600">Pengasuh Ketiga</span>
+                                    <h4 class="font-bold text-emerald-950 text-sm sm:text-base">Ust. Muh. Nidom Hamami AC, M.Pd</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Legalitas Piagam Terdaftar -->
+                    <div class="bg-emerald-900 text-white rounded-3xl p-6 sm:p-7 shadow-md relative overflow-hidden">
+                        <div class="absolute right-0 bottom-0 opacity-10 pointer-events-none">
+                            <svg class="w-32 h-32" fill="currentColor" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                        </div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-gold-500/20 text-gold-300 text-xs font-bold mb-3 border border-gold-400/30">Legalitas Resmi Kemenag RI</span>
+                        <h3 class="font-serif text-lg sm:text-xl font-bold text-white">Piagam Terdaftar Pondok Pesantren</h3>
+                        <ul class="mt-4 space-y-2.5 text-xs sm:text-sm text-emerald-100">
+                            <li class="flex justify-between border-b border-emerald-800 pb-2">
+                                <span class="text-emerald-300">Nomor Piagam</span>
+                                <span class="font-semibold text-right">Kd.13.09/5/PP.007/2051/2005</span>
+                            </li>
+                            <li class="flex justify-between border-b border-emerald-800 pb-2">
+                                <span class="text-emerald-300">Tanggal Ditetapkan</span>
+                                <span class="font-semibold">12 Desember 2005</span>
+                            </li>
+                            <li class="flex justify-between border-b border-emerald-800 pb-2">
+                                <span class="text-emerald-300">Nomor Statistik (NSPP)</span>
+                                <span class="font-bold text-gold-300">512 350 929 008</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span class="text-emerald-300">Alamat Resmi</span>
+                                <span class="font-semibold text-right">Jl. Manggar X No. 9, Patrang, Jember</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Persebaran & Latar Belakang Santri -->
+            <div class="mt-8 bg-white rounded-3xl p-6 sm:p-8 border border-cream-200 shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                    <div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-emerald-950">Asal & Latar Belakang Pendidikan Santri</h3>
+                        <p class="text-sm text-slate-600 mt-1">Santri PP. APIS Al Idrisy 2 Jember merupakan pelajar <strong>MAN 2 Jember</strong>, <strong>MTsN 2 Jember</strong>, serta <strong>Mahasiswa IAIN / UIN KHAS Jember</strong>.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 rounded-xl bg-emerald-50 text-emerald-900 font-bold text-xs border border-emerald-200">MTsN 2 Jember</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-emerald-50 text-emerald-900 font-bold text-xs border border-emerald-200">MAN 2 Jember</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-amber-50 text-gold-700 font-bold text-xs border border-amber-200">Mahasiswa IAIN / UIN</span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                    <div class="p-5 rounded-2xl bg-cream-50 border border-cream-200">
+                        <div class="flex items-center gap-2 text-emerald-900 font-bold text-sm mb-2">
+                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-700"></span>
+                            Dalam Kota Jember
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            Berasal dari berbagai kecamatan di seluruh wilayah Kabupaten Jember.
+                        </p>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-cream-50 border border-cream-200">
+                        <div class="flex items-center gap-2 text-gold-700 font-bold text-sm mb-2">
+                            <span class="w-2.5 h-2.5 rounded-full bg-gold-500"></span>
+                            Luar Kota (Jawa Timur)
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            Banyuwangi, Situbondo, Bondowoso, Lumajang, Surabaya, dan sekitarnya.
+                        </p>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-cream-50 border border-cream-200">
+                        <div class="flex items-center gap-2 text-emerald-950 font-bold text-sm mb-2">
+                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-950"></span>
+                            Luar Pulau (Nusantara)
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            Bali, Palembang, Pontianak, Irian Jaya / Papua, dan berbagai daerah Nusantara lainnya.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. VISI, MISI & FILOSOFI LAMBANG (INTERAKTIF) -->
+    <section id="visi-lambang" class="py-16 sm:py-24 bg-white border-y border-cream-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Visi & Misi Banner -->
+            <div class="islamic-pattern rounded-3xl p-8 sm:p-12 text-center text-white shadow-xl mb-16 relative overflow-hidden">
+                <span class="inline-block px-4 py-1 rounded-full bg-gold-500/20 text-gold-300 text-xs font-bold tracking-widest uppercase border border-gold-400/30 mb-4">
+                    Visi & Misi Pondok Pesantren
+                </span>
+                <blockquote class="font-serif text-xl sm:text-3xl lg:text-4xl font-bold leading-snug max-w-4xl mx-auto text-white">
+                    “Membentuk generasi Muslim yang <span class="text-gold-400">berilmu amaliyah</span>, <span class="text-gold-400">beramal ilmiyah</span> dan <span class="text-gold-400">berakhlaqul karimah</span> berdasarkan Ahlussunnah Wal Jama'ah”
+                </blockquote>
+                <p class="text-emerald-200 text-xs sm:text-sm mt-4 font-medium">Pondok Pesantren A.P.I.S Al Idrisy 2 Jember</p>
+            </div>
+
+            <!-- Interactive Emblem Explorer -->
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-bold tracking-widest uppercase text-gold-600">Makna Simbolik</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emerald-950 mt-2">Filosofi Lambang PP. APIS Al Idrisy 2</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                    Klik pada titik unsur <strong>(A – H)</strong> di atas lambang resmi atau pilih kartu penjelasan di samping untuk memahami 8 makna filosofisnya.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+                <!-- Interactive Emblem Hotspot Stage (5 Cols) -->
+                <div class="lg:col-span-5 bg-cream-50 rounded-3xl p-6 sm:p-8 border border-cream-200 flex flex-col items-center sticky top-24">
+                    <div class="text-center mb-4">
+                        <span class="inline-block px-3 py-1 rounded-full bg-emerald-900/10 text-emerald-900 text-xs font-bold">
+                            Klik Titik Unsur (A – H) pada Lambang
+                        </span>
+                    </div>
+
+                    <!-- Logo Resmi dengan Titik Hotspot A - H -->
+                    <div class="relative w-full max-w-[330px] aspect-square mx-auto flex items-center justify-center p-2 select-none">
+                        <img id="officialEmblemImg" src="https://drive.google.com/uc?export=view&id=159cDCjXrT7bl5BhBGXKYVGLFflelKgE4" alt="Logo Resmi Pondok Pesantren APIS Al Idrisy 2 Jember" class="w-full h-full object-contain drop-shadow-xl" onerror="handleOfficialLogoError(this)">
+
+                        <!-- Hotspot A: Logo Segi Lima (Sudut Kiri Atas) -->
+                        <button type="button" onclick="selectEmblemPart('A')" data-hotspot="A" style="top: 23%; left: 17%;" class="emblem-hotspot active cursor-pointer" title="Unsur A: Logo Segi Lima">A</button>
+                        <!-- Hotspot B: Bintang Sembilan (Bagian Atas) -->
+                        <button type="button" onclick="selectEmblemPart('B')" data-hotspot="B" style="top: 12%; left: 50%;" class="emblem-hotspot cursor-pointer" title="Unsur B: Bintang Sembilan">B</button>
+                        <!-- Hotspot C: Menara Masjid (Puncak Menara) -->
+                        <button type="button" onclick="selectEmblemPart('C')" data-hotspot="C" style="top: 29%; left: 50%;" class="emblem-hotspot cursor-pointer" title="Unsur C: Menara Masjid">C</button>
+                        <!-- Hotspot D: Pena (Tangkai Pena / Tengah) -->
+                        <button type="button" onclick="selectEmblemPart('D')" data-hotspot="D" style="top: 44%; left: 46%;" class="emblem-hotspot cursor-pointer" title="Unsur D: Pena">D</button>
+                        <!-- Hotspot E: Bola Dunia (Kanan Bola Dunia) -->
+                        <button type="button" onclick="selectEmblemPart('E')" data-hotspot="E" style="top: 45%; left: 58%;" class="emblem-hotspot cursor-pointer" title="Unsur E: Bola Dunia">E</button>
+                        <!-- Hotspot F: Kitab Terbuka (Tengah Kitab) -->
+                        <button type="button" onclick="selectEmblemPart('F')" data-hotspot="F" style="top: 60%; left: 50%;" class="emblem-hotspot cursor-pointer" title="Unsur F: Kitab Terbuka">F</button>
+                        <!-- Hotspot G: Jabat Tangan (Bagian Bawah) -->
+                        <button type="button" onclick="selectEmblemPart('G')" data-hotspot="G" style="top: 83%; left: 50%;" class="emblem-hotspot cursor-pointer" title="Unsur G: Jabat Tangan">G</button>
+                        <!-- Hotspot H: Ladam / Pita Bertulis (Sisi Kanan) -->
+                        <button type="button" onclick="selectEmblemPart('H')" data-hotspot="H" style="top: 39%; left: 79%;" class="emblem-hotspot cursor-pointer" title="Unsur H: Ladam / Pita Bertulis">H</button>
+                    </div>
+
+                    <div id="logoFallbackNotice" class="hidden mt-3 w-full p-3 rounded-xl bg-amber-50 border border-amber-200 text-left space-y-2">
+                        <p class="text-[11px] text-gold-700 font-semibold leading-snug">Logo resmi tidak dapat dimuat otomatis. Silakan pilih file logo atau tempelkan tautan gambar:</p>
+                        <input type="file" accept="image/*" onchange="loadLocalLogoFile(event)" class="block w-full text-[11px] text-slate-600 file:mr-2 file:py-1 file:px-2.5 file:rounded-lg file:border-0 file:text-[11px] file:font-semibold file:bg-emerald-900 file:text-white hover:file:bg-emerald-800 cursor-pointer">
+                        <input type="url" placeholder="Tempel URL gambar logo..." onchange="applyCustomLogoUrl(this.value)" class="w-full px-2.5 py-1.5 rounded-lg bg-white border border-cream-200 text-[11px] text-slate-700 focus:outline-none focus:border-emerald-700">
+                    </div>
+
+                    <!-- Highlighted Detail Box -->
+                    <div id="emblemActiveBox" class="mt-5 w-full bg-white rounded-2xl p-5 border-2 border-emerald-800 shadow-sm text-center">
+                        <span id="emblemActiveBadge" class="inline-block px-3 py-0.5 rounded-md bg-emerald-900 text-gold-400 text-xs font-bold mb-1.5">Unsur A</span>
+                        <h4 id="emblemActiveTitle" class="font-serif font-bold text-emerald-950 text-base sm:text-lg">Logo Segi Lima</h4>
+                        <p id="emblemActiveDesc" class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">Melambangkan Rukun Islam sebagai fondasi keimanan seorang Muslim dan Pancasila sebagai dasar kehidupan berbangsa dan bernegara.</p>
+                    </div>
+                </div>
+
+                <!-- 8 Philosophical Cards (7 Cols) -->
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4" id="emblemCardsContainer">
+                    <!-- Rendered dynamically via JS for active synchronization -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. KURIKULUM & KEGIATAN SANTRI -->
+    <section id="kurikulum" class="py-16 sm:py-24 cream-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-bold tracking-widest uppercase text-gold-600">Pendidikan & Pembinaan</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emerald-950 mt-2">Kurikulum & Kegiatan Santri</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                    Sistem pendidikan terpadu yang mencakup penguatan Al-Qur'an, kajian kitab kuning salafiyah, serta pengembangan minat bakat santri.
+                </p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10 no-print">
+                <button onclick="filterCurriculum('all')" data-cur-tab="all" class="cur-tab active px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm bg-emerald-900 text-white shadow-sm transition-all cursor-pointer">
+                    Semua Bidang (3)
+                </button>
+                <button onclick="filterCurriculum('quran')" data-cur-tab="quran" class="cur-tab px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm bg-white text-slate-700 border border-cream-200 hover:border-emerald-700 transition-all cursor-pointer">
+                    1. Taklim Diniyah Al-Qur'an
+                </button>
+                <button onclick="filterCurriculum('kitab')" data-cur-tab="kitab" class="cur-tab px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm bg-white text-slate-700 border border-cream-200 hover:border-emerald-700 transition-all cursor-pointer">
+                    2. Kajian Kitab Klasik
+                </button>
+                <button onclick="filterCurriculum('pendukung')" data-cur-tab="pendukung" class="cur-tab px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm bg-white text-slate-700 border border-cream-200 hover:border-emerald-700 transition-all cursor-pointer">
+                    3. Materi Pendukung & Ekskul
+                </button>
+            </div>
+
+            <!-- Curriculum Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Card 1: Taklim Diniyah Al-Qur'an -->
+                <div data-cur-card="quran" class="cur-card bg-white rounded-3xl p-6 sm:p-8 border border-cream-200 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="w-fit min-w-[3.5rem] h-14 px-2.5 rounded-2xl bg-emerald-900 text-gold-400 flex items-center justify-center font-arabic text-base font-bold leading-none whitespace-nowrap pb-0.5 mb-5 shadow-sm" dir="rtl" lang="ar">
+                            القرآن
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold-600">Program Inti 01</span>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-emerald-950 mt-1 mb-4">Taklim Diniyah Al-Qur'an</h3>
+                        <p class="text-sm text-slate-600 mb-6 leading-relaxed">
+                            Pembinaan bacaan Al-Qur'an secara berjenjang dan intensif setiap bakda Qiyamullail dan bakda Ashar untuk mencetak santri yang fasih dan cinta Al-Qur'an.
+                        </p>
+                        <div class="space-y-3">
+                            <div class="p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-100 flex items-center gap-3">
+                                <span class="w-7 h-7 rounded-lg bg-emerald-900 text-white text-xs font-bold flex items-center justify-center shrink-0">1</span>
+                                <div>
+                                    <h4 class="font-bold text-emerald-950 text-sm">Tartil Qur'an</h4>
+                                    <p class="text-xs text-slate-600">Pembenahan makhraj dan hukum tajwid</p>
+                                </div>
+                            </div>
+                            <div class="p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-100 flex items-center gap-3">
+                                <span class="w-7 h-7 rounded-lg bg-emerald-900 text-white text-xs font-bold flex items-center justify-center shrink-0">2</span>
+                                <div>
+                                    <h4 class="font-bold text-emerald-950 text-sm">Tilawah</h4>
+                                    <p class="text-xs text-slate-600">Seni baca Al-Qur'an dengan lagu (nagham)</p>
+                                </div>
+                            </div>
+                            <div class="p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-100 flex items-center gap-3">
+                                <span class="w-7 h-7 rounded-lg bg-emerald-900 text-white text-xs font-bold flex items-center justify-center shrink-0">3</span>
+                                <div>
+                                    <h4 class="font-bold text-emerald-950 text-sm">Tahfidz</h4>
+                                    <p class="text-xs text-slate-600">Hafalan Juz 'Amma dan surat-surat pilihan</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Kajian Kitab Klasik -->
+                <div data-cur-card="kitab" class="cur-card bg-white rounded-3xl p-6 sm:p-8 border border-cream-200 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="w-fit min-w-[3.5rem] h-14 px-2.5 rounded-2xl bg-gold-600 text-white flex items-center justify-center font-arabic text-base font-bold leading-none whitespace-nowrap pb-0.5 mb-5 shadow-sm" dir="rtl" lang="ar">
+                            الكتب
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-800">Program Inti 02</span>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-emerald-950 mt-1 mb-4">Kajian Kitab Klasik</h3>
+                        <p class="text-sm text-slate-600 mb-5 leading-relaxed">
+                            Pengajian kitab kuning salafiyah yang meliputi bidang akhlak, tauhid, fiqih, hadits, serta gramatika bahasa Arab (Nahwu & Shorof):
+                        </p>
+                        <div class="grid grid-cols-1 gap-2">
+                            <div class="px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 flex justify-between items-center">
+                                <span class="font-bold text-emerald-950 text-xs sm:text-sm">Ta'limul Muta'allim</span>
+                                <span class="text-[11px] px-2 py-0.5 rounded bg-amber-100 text-gold-700 font-semibold">Etika Belajar</span>
+                            </div>
+                            <div class="px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 flex justify-between items-center">
+                                <span class="font-bold text-emerald-950 text-xs sm:text-sm">Aqidatul Awam</span>
+                                <span class="text-[11px] px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">Tauhid / Aqidah</span>
+                            </div>
+                            <div class="px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 flex justify-between items-center">
+                                <span class="font-bold text-emerald-950 text-xs sm:text-sm">Mabadi Fiqhiyah</span>
+                                <span class="text-[11px] px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">Dasar Fiqih</span>
+                            </div>
+                            <div class="px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 flex justify-between items-center">
+                                <span class="font-bold text-emerald-950 text-xs sm:text-sm">Akhlaqul Lil Banin</span>
+                                <span class="text-[11px] px-2 py-0.5 rounded bg-amber-100 text-gold-700 font-semibold">Budi Pekerti</span>
+                            </div>
+                            <div class="px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 flex justify-between items-center">
+                                <span class="font-bold text-emerald-950 text-xs sm:text-sm">Al-Jurumiyah</span>
+                                <span class="text-[11px] px-2 py-0.5 rounded bg-slate-200 text-slate-700 font-semibold">Ilmu Nahwu</span>
+                            </div>
+                            <div class="px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 flex justify-between items-center">
+                                <span class="font-bold text-emerald-950 text-xs sm:text-sm">Lubabul Hadits</span>
+                                <span class="text-[11px] px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 font-semibold">Ilmu Hadits</span>
+                            </div>
+                            <div class="px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 flex justify-between items-center">
+                                <span class="font-bold text-emerald-950 text-xs sm:text-sm">Amtsilatul Tashrifiyah</span>
+                                <span class="text-[11px] px-2 py-0.5 rounded bg-slate-200 text-slate-700 font-semibold">Ilmu Shorof</span>
+                            </div>
+                            <div class="px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 flex justify-between items-center">
+                                <span class="font-bold text-emerald-950 text-xs sm:text-sm">Adab al-'Alim wal Muta'allim</span>
+                                <span class="text-[11px] px-2 py-0.5 rounded bg-amber-100 text-gold-700 font-semibold">Adab Guru & Murid</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Materi Pendukung & Ekstrakurikuler -->
+                <div data-cur-card="pendukung" class="cur-card bg-white rounded-3xl p-6 sm:p-8 border border-cream-200 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-800 text-gold-400 flex items-center justify-center mb-5 shadow-sm">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold-600">Pengembangan Diri 03</span>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-emerald-950 mt-1 mb-4">Materi Pendukung & Ekskul</h3>
+                        <p class="text-sm text-slate-600 mb-5 leading-relaxed">
+                            Bekal kecakapan dakwah kemasyarakatan, bahasa asing, akademik, seni Islami, serta olahraga:
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3.5 py-2 rounded-xl bg-emerald-50 text-emerald-950 border border-emerald-200 text-xs sm:text-sm font-semibold">🥁 Seni Hadrah</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-emerald-50 text-emerald-950 border border-emerald-200 text-xs sm:text-sm font-semibold">🇸🇦 Bahasa Arab</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-emerald-50 text-emerald-950 border border-emerald-200 text-xs sm:text-sm font-semibold">🇬🇧 Bahasa Inggris</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-amber-50 text-emerald-950 border border-amber-200 text-xs sm:text-sm font-semibold">🎙️ Khutbah & Dakwah</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-amber-50 text-emerald-950 border border-amber-200 text-xs sm:text-sm font-semibold">🕌 Pelatihan Bilal</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-cream-100 text-emerald-950 border border-cream-200 text-xs sm:text-sm font-semibold">📚 Bimbingan Belajar</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-cream-100 text-emerald-950 border border-cream-200 text-xs sm:text-sm font-semibold">🤲 Perawatan Jenazah</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-cream-100 text-emerald-950 border border-cream-200 text-xs sm:text-sm font-semibold">🚌 Wisata Religi</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-emerald-900 text-gold-300 text-xs sm:text-sm font-bold shadow-sm">⚽ Olahraga (APIS Soccer Club)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. JADWAL KEGIATAN RUTIN SANTRI (INTERAKTIF) -->
+    <section id="jadwal" class="py-16 sm:py-24 bg-white border-y border-cream-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-bold tracking-widest uppercase text-gold-600">Disiplin & Keseharian Santri</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emerald-950 mt-2">Jadwal Kegiatan Rutin Santri</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                    Harmonisasi aktivitas ibadah, pengajian kitab, dan sekolah formal dari bangun Qiyamullail hingga istirahat malam.
+                </p>
+            </div>
+
+            <!-- Controls: Day Switcher, Search & Current Time Highlight -->
+            <div class="bg-cream-50 p-4 sm:p-5 rounded-3xl border border-cream-200 mb-8 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 no-print">
+                <!-- Day Buttons -->
+                <div class="flex rounded-2xl bg-white p-1.5 border border-cream-200 shadow-xs">
+                    <button id="btnSeninSabtu" onclick="switchScheduleDay('senin-sabtu')" class="flex-1 md:flex-none px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-emerald-900 text-white transition-all cursor-pointer">
+                        Senin – Sabtu
+                    </button>
+                    <button id="btnAhad" onclick="switchScheduleDay('ahad')" class="flex-1 md:flex-none px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:text-emerald-900 transition-all cursor-pointer">
+                        Hari Ahad
+                    </button>
+                </div>
+
+                <!-- Search & Live Time Indicator -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                    <div class="relative">
+                        <input type="text" id="scheduleSearch" oninput="renderSchedule()" placeholder="Cari kegiatan (mis. Tartil, Kitab)..." class="w-full sm:w-64 pl-9 pr-4 py-2.5 rounded-xl bg-white border border-cream-200 text-xs sm:text-sm focus:outline-none focus:border-emerald-700">
+                        <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </div>
+                    <button onclick="highlightCurrentActivity()" class="px-4 py-2.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-gold-700 font-bold text-xs sm:text-sm flex items-center justify-center gap-1.5 transition-colors cursor-pointer" title="Sorot kegiatan berdasarkan jam sekarang">
+                        <span class="w-2 h-2 rounded-full bg-gold-600 animate-ping"></span>
+                        <span id="liveClockLabel">Cek Waktu Sekarang</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Schedule List Container -->
+            <div id="scheduleContainer" class="relative space-y-4">
+                <!-- Populated dynamically by JavaScript -->
+            </div>
+
+            <!-- Catatan Pengajar -->
+            <div class="mt-8 p-5 sm:p-6 rounded-2xl bg-emerald-950 text-emerald-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                <div class="flex items-start gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-gold-500/20 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white text-sm">Dewan Pengajar & Pembimbing</h4>
+                        <p class="text-xs sm:text-sm text-emerald-200 mt-0.5">
+                            Kegiatan dibimbing langsung oleh <strong>Pengasuh</strong>, <strong>Dewan Asatidz</strong>, <strong>Al Baitul Amin</strong>, serta <strong>Narasumber yang diundang</strong>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. PROGRAM TAHUNAN & SOSIAL KEMASYARAKATAN -->
+    <section id="program" class="py-16 sm:py-24 cream-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold tracking-widest uppercase text-gold-600">Rihlah & Pengabdian Umat</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emerald-950 mt-2">Program Tahunan & Sosial Kemasyarakatan</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                    Meneladani perjuangan para wali dan menumbuhkan kepekaan sosial santri di tengah masyarakat sekitar.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+                <!-- Kolom 1: Program Tahunan (Wisata Religi & Napak Tilas) -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 border border-cream-200 shadow-sm">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-11 h-11 rounded-2xl bg-emerald-900 text-gold-400 flex items-center justify-center shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-gold-600">Agenda Tahunan</span>
+                            <h3 class="font-serif text-xl sm:text-2xl font-bold text-emerald-950">Wisata Religi & Napak Tilas</h3>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="p-5 rounded-2xl bg-cream-50 border border-cream-200 hover:border-emerald-700 transition-all">
+                            <div class="flex items-center justify-between mb-1.5">
+                                <h4 class="font-bold text-emerald-950 text-base">1. Napak Tilas & Silaturahmi ke PP. Al Idris Ponorogo</h4>
+                                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-emerald-900 text-gold-300">Sanad Induk</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                Kunjungan anjangsana santri PP. Al Idrisy 2 Jember ke pesantren induk PP. Al Idris Banyudono, Ponorogo untuk mempererat tali silaturahmi dan meneladani jejak pendiri.
+                            </p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-cream-50 border border-cream-200 hover:border-emerald-700 transition-all">
+                            <div class="flex items-center justify-between mb-1.5">
+                                <h4 class="font-bold text-emerald-950 text-base">2. Wisata Religi Madura</h4>
+                                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-amber-100 text-gold-700">Ziarah Auliya</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                Rihlah spiritual berziarah ke makam para ulama dan waliyullah di Pulau Madura untuk bertabarruk serta memperkuat kecintaan terhadap ulama Nusantara.
+                            </p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-cream-50 border border-cream-200 hover:border-emerald-700 transition-all">
+                            <div class="flex items-center justify-between mb-1.5">
+                                <h4 class="font-bold text-emerald-950 text-base">3. Wisata Religi Wali 5, Makam Gus Dur & Bung Karno</h4>
+                                <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-emerald-100 text-emerald-900">27–28 Des 2024</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                Ziarah ke Makam Wali 5 (termasuk Astana Jenu & Makam Syaikh Abdul Jabbar), Makam KH. Abdurrahman Wahid (Gus Dur) di Tebuireng Jombang, serta Makam Proklamator Bung Karno di Blitar.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kolom 2: Sosial Kemasyarakatan -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 border border-cream-200 shadow-sm">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-11 h-11 rounded-2xl bg-gold-600 text-white flex items-center justify-center shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-800">Sentuhan Mendekati Khalayak</span>
+                            <h3 class="font-serif text-xl sm:text-2xl font-bold text-emerald-950">Sosial Kemasyarakatan</h3>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-5 rounded-2xl bg-emerald-50/60 border border-emerald-100">
+                            <div class="w-9 h-9 rounded-xl bg-emerald-900 text-gold-400 flex items-center justify-center font-bold text-sm mb-3">01</div>
+                            <h4 class="font-bold text-emerald-950 text-base mb-1.5">Santunan Anak Yatim</h4>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                Bakti sosial, doa bersama, dan pemberian santunan kasih sayang kepada anak-anak yatim di lingkungan pesantren.
+                            </p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-amber-50/60 border border-amber-100">
+                            <div class="w-9 h-9 rounded-xl bg-gold-600 text-white flex items-center justify-center font-bold text-sm mb-3">02</div>
+                            <h4 class="font-bold text-emerald-950 text-base mb-1.5">Tali Asih Dhuafa & Buka Bersama</h4>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                Penyaluran paket sembako tali asih kepada kaum dhuafa serta buka puasa bersama pada momentum Ramadhan Mubarak.
+                            </p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-amber-50/60 border border-amber-100">
+                            <div class="w-9 h-9 rounded-xl bg-gold-600 text-white flex items-center justify-center font-bold text-sm mb-3">03</div>
+                            <h4 class="font-bold text-emerald-950 text-base mb-1.5">Kerja Bakti Lingkungan</h4>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                Gotong royong santri membersihkan dan memperindah lingkungan sekitar asrama serta fasilitas umum warga.
+                            </p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-emerald-50/60 border border-emerald-100">
+                            <div class="w-9 h-9 rounded-xl bg-emerald-900 text-gold-400 flex items-center justify-center font-bold text-sm mb-3">04</div>
+                            <h4 class="font-bold text-emerald-950 text-base mb-1.5">Penyembelihan & Distribusi Qurban</h4>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                Pelaksanaan ibadah Idul Adha mulai dari penyembelihan hewan qurban hingga pendistribusian paket daging qurban kepada masyarakat sekitar.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="islamic-pattern text-white pt-14 pb-10 border-t-4 border-gold-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="font-arabic text-3xl sm:text-4xl text-gold-400 mb-2">اَلْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِيْنَ</div>
+            <p class="font-serif text-xl sm:text-2xl font-bold tracking-wide text-white">SYUKRON KATSIR • TERIMA KASIH</p>
+            <p class="text-emerald-200 text-xs sm:text-sm max-w-xl mx-auto mt-3 leading-relaxed">
+                Pondok Pesantren A.P.I.S (Asrama Pelajar Islam Salafiyah) Al Idrisy 2 Jember<br>
+                Jl. Manggar X No. 9, Kel. Patrang, Kec. Patrang, Kab. Jember, Jawa Timur • NSPP: 512 350 929 008
+            </p>
+            <div class="mt-8 pt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-emerald-300/80">
+                <span>Selayang Pandang PP. APIS Al Idrisy 2 Jember</span>
+                <a href="#beranda" class="text-gold-400 hover:text-gold-300 font-semibold no-print">Kembali ke Atas ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL MODE PRESENTASI (SLIDE VIEW) -->
+    <div id="presentationModal" class="fixed inset-0 z-50 hidden bg-emerald-950/95 backdrop-blur-md flex items-center justify-center p-4 sm:p-6 no-print">
+        <div class="bg-cream-50 text-slate-800 rounded-3xl max-w-4xl w-full shadow-2xl border-2 border-gold-500 overflow-hidden flex flex-col max-h-[90vh]">
+            <!-- Modal Header -->
+            <div class="bg-emerald-900 text-white px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <span class="px-2.5 py-1 rounded-lg bg-gold-500 text-emerald-950 font-bold text-xs" id="slideCounter">Slide 1 / 6</span>
+                    <span class="font-serif font-bold text-sm sm:text-base text-gold-300">Presentasi Selayang Pandang</span>
+                </div>
+                <button onclick="closePresentationMode()" class="p-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors cursor-pointer" title="Tutup Mode Slide">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+
+            <!-- Slide Content Body -->
+            <div id="slideBody" class="p-6 sm:p-10 overflow-y-auto flex-1 flex flex-col justify-center">
+                <!-- Rendered via JS -->
+            </div>
+
+            <!-- Slide Navigation Footer -->
+            <div class="bg-white border-t border-cream-200 px-6 py-4 flex items-center justify-between">
+                <button onclick="prevSlide()" id="btnPrevSlide" class="px-4 py-2.5 rounded-xl bg-cream-100 hover:bg-cream-200 text-emerald-950 font-bold text-xs sm:text-sm disabled:opacity-40 cursor-pointer">
+                    ← Sebelumnya
+                </button>
+                <div class="flex gap-1.5" id="slideDots"></div>
+                <button onclick="nextSlide()" id="btnNextSlide" class="px-5 py-2.5 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white font-bold text-xs sm:text-sm cursor-pointer">
+                    Selanjutnya →
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // 1. DATA FILOSOFI LAMBANG (A - H)
+        const emblemData = [
+            {
+                id: 'A',
+                title: 'Logo Segi Lima',
+                short: 'Rukun Islam dan Pancasila',
+                desc: 'Melambangkan Rukun Islam sebagai fondasi keimanan seorang Muslim dan Pancasila sebagai dasar kehidupan berbangsa dan bernegara.'
+            },
+            {
+                id: 'B',
+                title: 'Bintang Sembilan',
+                short: 'Rasulullah SAW, Khulafaur Rasyidin, Imam 4 Madzhab & Wali Songo',
+                desc: '1 bintang besar tengah atas melambangkan Rasulullah SAW; 4 bintang di bawahnya melambangkan Khulafaur Rasyidin; 4 bintang paling bawah melambangkan Imam 4 Madzhab; serta keseluruhan bintang sembilan melambangkan Wali Songo.'
+            },
+            {
+                id: 'C',
+                title: 'Menara Masjid',
+                short: 'Jalan menuju cita-cita luhur',
+                desc: 'Menara masjid yang menjulang tinggi melambangkan arah dan jalan perjuangan santri menuju cita-cita yang luhur di dunia dan akhirat.'
+            },
+            {
+                id: 'D',
+                title: 'Pena',
+                short: 'Inovasi ilmu amaliyah & kreativitas amal ilmiah',
+                desc: 'Santri sebagai pelajar memiliki inovasi dalam mengembangkan ilmu amaliyah dan kreativitas dalam mengaplikasikan amal ilmiah berlandaskan Ahlussunnah Wal Jama\'ah.'
+            },
+            {
+                id: 'E',
+                title: 'Bola Dunia',
+                short: 'Bumi sebagai lahan perjuangan ilmu pengetahuan',
+                desc: 'Melambangkan bumi sebagai lahan perjuangan dan pengabdian santri untuk mengembangkan serta menyebarkan ilmu pengetahuan yang bermanfaat.'
+            },
+            {
+                id: 'F',
+                title: 'Kitab Terbuka',
+                short: 'Cakrawala keilmuan yang harus digali',
+                desc: 'Kitab kuning terbuka bertuliskan Al-Idrisy melambangkan luasnya cakrawala keilmuan Islam yang senantiasa harus digali dan dipelajari.'
+            },
+            {
+                id: 'G',
+                title: 'Jabat Tangan',
+                short: 'Ukhuwah Islamiyah, Wathaniyah & Basyariyah',
+                desc: 'Santri harus selalu menjalin persaudaraan: Ukhuwah Islamiyah (persaudaraan sesama Muslim), Ukhuwah Wathaniyah (persaudaraan sebangsa), dan Ukhuwah Basyariyah (persaudaraan sesama umat manusia).'
+            },
+            {
+                id: 'H',
+                title: 'Ladam / Pita Bertulis',
+                short: 'Identitas Pondok Pesantren APIS Al Idrisy 2 Jember',
+                desc: 'Ladam bertuliskan "Pondok Pesantren A.P.I.S Al-Idrisy 2 Jember" merupakan identitas resmi lembaga yang menaungi seluruh aktivitas pendidikan dan kepesantrenan.'
+            }
+        ];
+
+        let selectedEmblem = 'A';
+
+        function handleOfficialLogoError(imgEl) {
+            if (!imgEl.dataset.triedThumbnail) {
+                imgEl.dataset.triedThumbnail = '1';
+                imgEl.src = 'https://drive.google.com/thumbnail?id=159cDCjXrT7bl5BhBGXKYVGLFflelKgE4&sz=w1000';
+                return;
+            }
+            const notice = document.getElementById('logoFallbackNotice');
+            if (notice) {
+                notice.classList.remove('hidden');
+            }
+        }
+
+        function loadLocalLogoFile(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const imgEl = document.getElementById('officialEmblemImg');
+                if (imgEl && e.target && e.target.result) {
+                    imgEl.src = e.target.result;
+                    document.getElementById('logoFallbackNotice').classList.add('hidden');
+                }
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function applyCustomLogoUrl(url) {
+            const trimmed = (url || '').trim();
+            if (!trimmed) return;
+            const imgEl = document.getElementById('officialEmblemImg');
+            if (imgEl) {
+                imgEl.dataset.triedThumbnail = '1';
+                imgEl.src = trimmed;
+                document.getElementById('logoFallbackNotice').classList.add('hidden');
+            }
+        }
+
+        function renderEmblemCards() {
+            const container = document.getElementById('emblemCardsContainer');
+            container.innerHTML = emblemData.map(item => {
+                const isActive = item.id === selectedEmblem;
+                return `
+                    <button type="button" onclick="selectEmblemPart('${item.id}')" class="text-left p-5 rounded-2xl border transition-all cursor-pointer ${
+                        isActive 
+                        ? 'bg-emerald-900 text-white border-emerald-900 shadow-md scale-[1.01]' 
+                        : 'bg-cream-50 text-slate-800 border-cream-200 hover:border-emerald-700 hover:bg-white'
+                    }">
+                        <div class="flex items-center gap-2.5 mb-2">
+                            <span class="w-7 h-7 rounded-lg flex items-center justify-center font-bold text-xs shrink-0 ${
+                                isActive ? 'bg-gold-500 text-emerald-950' : 'bg-emerald-900 text-gold-400'
+                            }">${item.id}</span>
+                            <h4 class="font-serif font-bold text-sm sm:text-base leading-tight">${item.title}</h4>
+                        </div>
+                        <p class="text-xs sm:text-[13px] leading-relaxed ${isActive ? 'text-emerald-100' : 'text-slate-600'}">${item.desc}</p>
+                    </button>
+                `;
+            }).join('');
+
+            // Sinkronkan status aktif titik hotspot (A - H) di atas logo resmi
+            document.querySelectorAll('.emblem-hotspot').forEach(spot => {
+                const spotId = spot.getAttribute('data-hotspot');
+                if (spotId === selectedEmblem) {
+                    spot.classList.add('active');
+                } else {
+                    spot.classList.remove('active');
+                }
+            });
+
+            // Perbarui kotak detail aktif di bawah logo
+            const current = emblemData.find(e => e.id === selectedEmblem);
+            if (current) {
+                document.getElementById('emblemActiveBadge').textContent = `Unsur ${current.id}`;
+                document.getElementById('emblemActiveTitle').textContent = current.title;
+                document.getElementById('emblemActiveDesc').textContent = current.desc;
+            }
+        }
+
+        function selectEmblemPart(id) {
+            selectedEmblem = id;
+            renderEmblemCards();
+        }
+
+        // 2. FILTER KURIKULUM
+        function filterCurriculum(category) {
+            // Update buttons
+            document.querySelectorAll('.cur-tab').forEach(btn => {
+                if (btn.getAttribute('data-cur-tab') === category) {
+                    btn.className = 'cur-tab active px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm bg-emerald-900 text-white shadow-sm transition-all cursor-pointer';
+                } else {
+                    btn.className = 'cur-tab px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm bg-white text-slate-700 border border-cream-200 hover:border-emerald-700 transition-all cursor-pointer';
+                }
+            });
+
+            // Filter cards
+            document.querySelectorAll('.cur-card').forEach(card => {
+                const cardCat = card.getAttribute('data-cur-card');
+                if (category === 'all' || cardCat === category) {
+                    card.classList.remove('hidden');
+                    card.classList.add('fade-in');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // 3. DATA JADWAL KEGIATAN RUTIN
+        const scheduleData = {
+            'senin-sabtu': [
+                { start: '03:30', end: '03:45', time: '03.30 – 03.45', activity: 'Qiyamullail', category: 'Ibadah' },
+                { start: '03:45', end: '04:00', time: '03.45 – 04.00', activity: 'Tartil Al-Qur\'an', category: 'Al-Qur\'an' },
+                { start: '04:00', end: '04:45', time: '04.00 – 04.45', activity: 'Sholat Subuh berjama\'ah, Dzikir & Baca Surat Al-Waqi\'ah', category: 'Ibadah' },
+                { start: '04:45', end: '05:30', time: '04.45 – 05.30', activity: 'Pengajian Kitab / Istighosah / Tahfidz Juz \'Amma', category: 'Taklim' },
+                { start: '05:30', end: '06:00', time: '05.30 – 06.00', activity: 'Piket Kebersihan dan Persiapan ke Sekolah', category: 'Kemandirian' },
+                { start: '06:00', end: '06:45', time: '06.00 – 06.45', activity: 'Sarapan Pagi', category: 'Harian' },
+                { start: '06:45', end: '16:00', time: '06.45 – 16.00', activity: 'Kegiatan Pembelajaran di Sekolah Formal (MTsN 2 / MAN 2 / Kampus)', category: 'Formal' },
+                { start: '16:30', end: '17:45', time: '16.30 – 17.45', activity: 'Tartil Al-Qur\'an Sore', category: 'Al-Qur\'an' },
+                { start: '17:45', end: '18:45', time: '17.45 – 18.45', activity: 'Sholat Maghrib berjamaah, Dzikir & Baca Surat Al-Mulk', category: 'Ibadah' },
+                { start: '18:45', end: '20:00', time: '18.45 – 20.00', activity: 'Makan Malam, Sholat Isya\' berjamaah, Dzikir/Wirid, Taklim/Pengajian Kitab/Tartil Qur\'an, Tilawah/Sholawatan/Dhiba\'iyah/Tahlil', category: 'Taklim' },
+                { start: '20:00', end: '22:00', time: '20.00 – 22.00', activity: 'Wajib Belajar & Kegiatan Pribadi', category: 'Belajar' },
+                { start: '22:00', end: '03:30', time: '22.00 – 03.30', activity: 'Istirahat Malam', category: 'Istirahat' }
+            ],
+            'ahad': [
+                { start: '07:00', end: '09:00', time: '07.00 – 09.00', activity: 'Sholat Dhuha / Kerja Bhakti / Olah Raga', category: 'Minggu I, II, III' },
+                { start: '05:00', end: '12:00', time: '05.00 – Selesai', activity: 'Khotmil Qur\'an (Setiap Bulan)', category: 'Minggu IV' }
+            ]
+        };
+
+        let activeScheduleDay = 'senin-sabtu';
+        let highlightActiveTime = false;
+
+        function switchScheduleDay(day) {
+            activeScheduleDay = day;
+            const btnSS = document.getElementById('btnSeninSabtu');
+            const btnAhad = document.getElementById('btnAhad');
+
+            if (day === 'senin-sabtu') {
+                btnSS.className = 'flex-1 md:flex-none px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-emerald-900 text-white transition-all cursor-pointer';
+                btnAhad.className = 'flex-1 md:flex-none px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:text-emerald-900 transition-all cursor-pointer';
+            } else {
+                btnAhad.className = 'flex-1 md:flex-none px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-emerald-900 text-white transition-all cursor-pointer';
+                btnSS.className = 'flex-1 md:flex-none px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:text-emerald-900 transition-all cursor-pointer';
+            }
+            renderSchedule();
+        }
+
+        function isNowInRange(startStr, endStr) {
+            const now = new Date();
+            const currentMins = now.getHours() * 60 + now.getMinutes();
+            const [sH, sM] = startStr.split(':').map(Number);
+            const [eH, eM] = endStr.split(':').map(Number);
+            const startMins = sH * 60 + sM;
+            const endMins = eH * 60 + eM;
+
+            if (startMins <= endMins) {
+                return currentMins >= startMins && currentMins < endMins;
+            } else {
+                // Overnight (e.g., 22:00 - 03:30)
+                return currentMins >= startMins || currentMins < endMins;
+            }
+        }
+
+        function highlightCurrentActivity() {
+            highlightActiveTime = true;
+            const now = new Date();
+            const isSunday = now.getDay() === 0;
+            switchScheduleDay(isSunday ? 'ahad' : 'senin-sabtu');
+            
+            const hh = String(now.getHours()).padStart(2, '0');
+            const mm = String(now.getMinutes()).padStart(2, '0');
+            document.getElementById('liveClockLabel').textContent = `Pukul ${hh}:${mm} WIB`;
+
+            setTimeout(() => {
+                const activeEl = document.querySelector('.schedule-now-active');
+                if (activeEl) {
+                    activeEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+            }, 100);
+        }
+
+        function renderSchedule() {
+            const container = document.getElementById('scheduleContainer');
+            const query = document.getElementById('scheduleSearch').value.toLowerCase().trim();
+            const items = scheduleData[activeScheduleDay].filter(item => 
+                item.activity.toLowerCase().includes(query) || 
+                item.time.toLowerCase().includes(query) ||
+                item.category.toLowerCase().includes(query)
+            );
+
+            if (items.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-12 bg-cream-50 rounded-3xl border border-dashed border-cream-200 text-slate-500 text-sm">
+                        Tidak ditemukan jadwal kegiatan yang cocok dengan kata kunci "<strong>${query}</strong>".
+                    </div>
+                `;
+                return;
+            }
+
+            // Gaya warna & ikon per kategori agar lebih visual dan mudah dipindai
+            const categoryStyles = {
+                'Ibadah': { badge: 'bg-emerald-100 text-emerald-900 border-emerald-200', dot: 'bg-emerald-700', icon: '🕌' },
+                'Al-Qur\'an': { badge: 'bg-amber-100 text-amber-900 border-amber-200', dot: 'bg-gold-500', icon: '📖' },
+                'Taklim': { badge: 'bg-teal-100 text-teal-900 border-teal-200', dot: 'bg-teal-600', icon: '📚' },
+                'Kemandirian': { badge: 'bg-sky-100 text-sky-900 border-sky-200', dot: 'bg-sky-600', icon: '🧹' },
+                'Harian': { badge: 'bg-orange-100 text-orange-900 border-orange-200', dot: 'bg-orange-500', icon: '🍽️' },
+                'Formal': { badge: 'bg-indigo-100 text-indigo-900 border-indigo-200', dot: 'bg-indigo-600', icon: '🎓' },
+                'Belajar': { badge: 'bg-purple-100 text-purple-900 border-purple-200', dot: 'bg-purple-600', icon: '✍️' },
+                'Istirahat': { badge: 'bg-slate-200 text-slate-800 border-slate-300', dot: 'bg-slate-500', icon: '🌙' },
+                'Minggu I, II, III': { badge: 'bg-emerald-100 text-emerald-900 border-emerald-200', dot: 'bg-emerald-700', icon: '☀️' },
+                'Minggu IV': { badge: 'bg-amber-100 text-amber-900 border-amber-200', dot: 'bg-gold-500', icon: '✨' }
+            };
+
+            const timelineWrapper = items.length > 1
+                ? `<div class="hidden sm:block absolute left-[17px] top-6 bottom-6 w-0.5 bg-gradient-to-b from-emerald-800/30 via-gold-500/40 to-emerald-800/30"></div>`
+                : '';
+
+            container.innerHTML = timelineWrapper + items.map(item => {
+                const isCurrent = highlightActiveTime && isNowInRange(item.start, item.end);
+                const style = categoryStyles[item.category] || { badge: 'bg-white text-emerald-800 border-cream-200', dot: 'bg-emerald-700', icon: '•' };
+
+                return `
+                    <div class="relative sm:pl-12 group">
+                        <!-- Titik Timeline (Desktop/Tablet) -->
+                        <span class="hidden sm:flex absolute left-[9px] top-1/2 -translate-y-1/2 w-[18px] h-[18px] rounded-full border-[3px] border-white shadow-sm items-center justify-center transition-transform group-hover:scale-110 ${
+                            isCurrent ? 'bg-gold-500 ring-4 ring-gold-300/60 scale-110' : style.dot
+                        }"></span>
+
+                        <!-- Kartu Kegiatan -->
+                        <div class="p-4 sm:p-5 rounded-2xl border transition-all duration-200 flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-4 ${
+                            isCurrent 
+                            ? 'schedule-now-active bg-gradient-to-r from-amber-50 to-white border-gold-500 ring-2 ring-gold-400/50 shadow-md' 
+                            : 'bg-cream-50/80 border-cream-200 hover:bg-white hover:border-emerald-700/40 hover:shadow-sm'
+                        }">
+                            <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4 min-w-0">
+                                <!-- Badge Waktu -->
+                                <div class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl font-sans tabular-nums tracking-tight text-xs sm:text-sm font-extrabold w-fit shrink-0 shadow-xs ${
+                                    isCurrent ? 'bg-gold-500 text-emerald-950' : 'bg-emerald-900 text-white'
+                                }">
+                                    <svg class="w-3.5 h-3.5 shrink-0 ${isCurrent ? 'text-emerald-950' : 'text-gold-400'}" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                    <span>${item.time}</span>
+                                </div>
+
+                                <!-- Ikon & Nama Kegiatan -->
+                                <div class="flex items-start gap-2.5 min-w-0">
+                                    <span class="text-lg leading-tight shrink-0 mt-0.5" aria-hidden="true">${style.icon}</span>
+                                    <div class="min-w-0">
+                                        <p class="font-semibold text-emerald-950 text-sm sm:text-base leading-snug">
+                                            ${item.activity}
+                                        </p>
+                                        ${isCurrent ? '<span class="mt-1 inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-gold-500 text-emerald-950 uppercase tracking-wide"><span class="w-1.5 h-1.5 rounded-full bg-emerald-950 animate-pulse"></span>Sedang Berlangsung</span>' : ''}
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Badge Kategori -->
+                            <span class="self-start md:self-center px-3 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold border shrink-0 ${
+                                isCurrent ? 'bg-amber-200 text-gold-900 border-amber-300' : style.badge
+                            }">
+                                ${item.category}
+                            </span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // 4. MOBILE MENU TOGGLE
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        // 5. MODE PRESENTASI (SLIDE VIEW)
+        const presentationSlides = [
+            {
+                badge: 'Slide 1 • Pembukaan',
+                title: 'Selayang Pandang PP. APIS Al Idrisy 2 Jember',
+                content: `
+                    <p class="text-base sm:text-lg text-slate-700 leading-relaxed mb-4">
+                        <strong class="text-emerald-900">"Sentuhan Mendekati Khalayak"</strong> — Asrama Pelajar Islam Salafiyah (A.P.I.S) adalah lembaga pendidikan pesantren yang berlokasi di <strong>Jl. Manggar X No. 9, Patrang, Jember, Jawa Timur</strong>.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                        <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
+                            <span class="font-bold text-emerald-900 block">NSPP Resmi Kemenag</span>
+                            <span class="text-slate-700">512 350 929 008 (Piagam No. Kd.13.09/5/PP.007/2051/2005)</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200">
+                            <span class="font-bold text-gold-700 block">Latar Belakang Santri</span>
+                            <span class="text-slate-700">Siswa MTsN 2 Jember, MAN 2 Jember, & Mahasiswa IAIN/UIN dari seluruh Nusantara.</span>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                badge: 'Slide 2 • Sejarah & Pengasuh',
+                title: 'Akar Keilmuan & Kepemimpinan',
+                content: `
+                    <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+                        <li class="p-3.5 rounded-xl bg-white border border-cream-200">
+                            <strong class="text-emerald-950">Pesantren Induk:</strong> Berakar dari Yayasan PP. Al Idris Banyudono, Ponorogo (Jl. Urip Sumoharjo No. 111) yang didirikan oleh <strong>KH. Moh. Idris</strong>.
+                        </li>
+                        <li class="p-3.5 rounded-xl bg-white border border-cream-200">
+                            <strong class="text-emerald-950">Sejarah Pendirian:</strong> Pembangunan awal dimulai tahun <strong>1987</strong> dan resmi berdiri pada tahun <strong>1989</strong>.
+                        </li>
+                        <li class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200">
+                            <strong class="text-emerald-950">Pendiri & Pengasuh Pertama:</strong> Drs. KH. Ahmad Baihaqie Idris, M.Pd.I<br>
+                            <strong class="text-emerald-950">Pengasuh Kedua:</strong> Ust. KH. Syifa Nur Asfahan<br>
+                            <strong class="text-emerald-950">Pengasuh Ketiga:</strong> Ust. Muh. Nidom Hamami AC, M.Pd
+                        </li>
+                    </ul>
+                `
+            },
+            {
+                badge: 'Slide 3 • Visi & Misi',
+                title: 'Tujuan Pendidikan Pesantren',
+                content: `
+                    <div class="p-6 rounded-2xl bg-emerald-900 text-white text-center shadow-md mb-4">
+                        <p class="font-serif text-lg sm:text-2xl font-bold leading-relaxed">
+                            “Membentuk generasi Muslim yang <span class="text-gold-400">berilmu amaliyah</span>, <span class="text-gold-400">beramal ilmiyah</span> dan <span class="text-gold-400">berakhlaqul karimah</span> berdasarkan Ahlussunnah Wal Jama'ah”
+                        </p>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 text-center">
+                        Dilambangkan dengan Segi Lima (Rukun Islam & Pancasila), Bintang Sembilan, Menara Masjid, Pena, Bola Dunia, Kitab Terbuka, Jabat Tangan Ukhuwah, dan Ladam Identitas.
+                    </p>
+                `
+            },
+            {
+                badge: 'Slide 4 • Kurikulum',
+                title: 'Kurikulum Terpadu Salafiyah & Modern',
+                content: `
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+                        <div class="p-4 rounded-2xl bg-white border border-cream-200">
+                            <h4 class="font-bold text-emerald-900 mb-2">1. Taklim Al-Qur'an</h4>
+                            <p class="text-slate-600">Tartil Qur'an, Tilawah, dan Tahfidz Juz 'Amma.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white border border-cream-200">
+                            <h4 class="font-bold text-gold-700 mb-2">2. Kajian Kitab Klasik</h4>
+                            <p class="text-slate-600">Ta'limul Muta'allim, Aqidatul Awam, Mabadi Fiqhiyah, Akhlaqul Lil Banin, Jurumiyah, Lubabul Hadits, Amtsilatul Tashrifiyah, Adab al-'Alim wal Muta'allim.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white border border-cream-200">
+                            <h4 class="font-bold text-emerald-900 mb-2">3. Materi Pendukung</h4>
+                            <p class="text-slate-600">Seni Hadrah, B. Arab & Inggris, Khutbah, Pelatihan Bilal, Bimbel, Perawatan Jenazah, Wisata Religi, & APIS Soccer Club.</p>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                badge: 'Slide 5 • Kedisiplinan',
+                title: 'Ritme Jadwal Kegiatan Harian',
+                content: `
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm">
+                        <div class="p-4 rounded-2xl bg-white border border-cream-200 space-y-1.5">
+                            <h4 class="font-bold text-emerald-950">Pagi (03.30 – 06.45)</h4>
+                            <p class="text-slate-600">Qiyamullail, Tartil Qur'an, Subuh Berjamaah & Al-Waqi'ah, Pengajian Kitab/Istighosah/Tahfidz, Piket & Sarapan.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white border border-cream-200 space-y-1.5">
+                            <h4 class="font-bold text-emerald-950">Siang (06.45 – 16.00)</h4>
+                            <p class="text-slate-600">Kegiatan Pembelajaran di Sekolah Formal / Kampus.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white border border-cream-200 space-y-1.5">
+                            <h4 class="font-bold text-emerald-950">Sore – Malam (16.30 – 22.00)</h4>
+                            <p class="text-slate-600">Tartil Sore, Maghrib & Al-Mulk, Isya', Taklim Kitab/Sholawatan/Dhiba'iyah/Tahlil, dan Wajib Belajar.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200 space-y-1.5">
+                            <h4 class="font-bold text-gold-700">Khusus Hari Ahad</h4>
+                            <p class="text-slate-700">Minggu I–III: Sholat Dhuha, Kerja Bakti & Olahraga (07.00–09.00).<br>Minggu IV: Khotmil Qur'an Bulanan (05.00–Selesai).</p>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                badge: 'Slide 6 • Program & Penutup',
+                title: 'Program Tahunan & Sosial Kemasyarakatan',
+                content: `
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm mb-4">
+                        <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
+                            <h4 class="font-bold text-emerald-950 mb-1.5">Wisata Religi & Napak Tilas</h4>
+                            <p class="text-slate-700">Napak Tilas ke PP. Al Idris Ponorogo, Wisata Religi Madura, serta Ziarah Makam Wali 5, Makam Gus Dur, dan Makam Bung Karno.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200">
+                            <h4 class="font-bold text-emerald-950 mb-1.5">Bakti Sosial Kemasyarakatan</h4>
+                            <p class="text-slate-700">Santunan Anak Yatim, Tali Asih Kaum Dhuafa & Buka Bersama Ramadhan, Kerja Bakti Lingkungan, serta Penyembelihan & Distribusi Qurban.</p>
+                        </div>
+                    </div>
+                    <p class="text-center font-serif font-bold text-emerald-900 text-base">Alhamdulillah • Syukron Katsir • Terima Kasih</p>
+                `
+            }
+        ];
+
+        let currentSlideIdx = 0;
+
+        function openPresentationMode() {
+            currentSlideIdx = 0;
+            document.getElementById('presentationModal').classList.remove('hidden');
+            renderSlide();
+        }
+
+        function closePresentationMode() {
+            document.getElementById('presentationModal').classList.add('hidden');
+        }
+
+        function renderSlide() {
+            const slide = presentationSlides[currentSlideIdx];
+            document.getElementById('slideCounter').textContent = `Slide ${currentSlideIdx + 1} / ${presentationSlides.length}`;
+            document.getElementById('slideBody').innerHTML = `
+                <div class="fade-in">
+                    <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-gold-700 text-xs font-bold mb-2">${slide.badge}</span>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-emerald-950 mb-5">${slide.title}</h3>
+                    ${slide.content}
+                </div>
+            `;
+
+            document.getElementById('btnPrevSlide').disabled = currentSlideIdx === 0;
+            const nextBtn = document.getElementById('btnNextSlide');
+            nextBtn.textContent = currentSlideIdx === presentationSlides.length - 1 ? 'Selesai ✓' : 'Selanjutnya →';
+
+            // Dots
+            document.getElementById('slideDots').innerHTML = presentationSlides.map((_, idx) => `
+                <button onclick="goToSlide(${idx})" class="w-2.5 h-2.5 rounded-full transition-all cursor-pointer ${
+                    idx === currentSlideIdx ? 'bg-emerald-900 w-6' : 'bg-cream-200 hover:bg-emerald-700/40'
+                }"></button>
+            `).join('');
+        }
+
+        function nextSlide() {
+            if (currentSlideIdx < presentationSlides.length - 1) {
+                currentSlideIdx++;
+                renderSlide();
+            } else {
+                closePresentationMode();
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlideIdx > 0) {
+                currentSlideIdx--;
+                renderSlide();
+            }
+        }
+
+        function goToSlide(idx) {
+            currentSlideIdx = idx;
+            renderSlide();
+        }
+
+        // Keyboard navigation for Presentation Mode
+        document.addEventListener('keydown', (e) => {
+            const modal = document.getElementById('presentationModal');
+            if (!modal.classList.contains('hidden')) {
+                if (e.key === 'ArrowRight') nextSlide();
+                if (e.key === 'ArrowLeft') prevSlide();
+                if (e.key === 'Escape') closePresentationMode();
+            }
+        });
+
+        // INITIALIZE ON LOAD
+        window.onload = function() {
+            renderEmblemCards();
+            renderSchedule();
+        };
+    </script>
+</body>
+</html>
